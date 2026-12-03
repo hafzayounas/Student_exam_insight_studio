@@ -1,0 +1,14 @@
+STUDENT EXAM SCORE REPORT
+Rows before cleaning: 6608
+Rows after cleaning: 6606
+Missing values left: 0
+Duplicates left: 0
+MAE: 0.424
+RMSE: 1.523
+R2: 0.825
+Top factors (correlation with Exam_Score):
+Attendance              0.582458
+Hours_Studied           0.446007
+Previous_Scores         0.174461
+Access_to_Resources     0.170936
+Parental_Involvement    0.160112
