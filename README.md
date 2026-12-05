@@ -19,7 +19,7 @@ trains a Linear Regression model, and predicts a student's exam score.
 - **Name:** Student Performance Factors
 - **Author:** Lai Nguyen (lainguyn123)
 - **URL:** https://www.kaggle.com/datasets/lainguyn123/student-performancefactors
-- **Licence:** as shown on the Kaggle page (write the exact licence name here)
+- **Licence:** CC0: Public Domain
 - **Size:** 6,608 rows x 20 columns. Target: `Exam_Score` (regression).
 - **Problems fixed:** missing values, 1 duplicate, numbers written as words in `Hours_Studied`,
   1 impossible score (101), and outliers.
@@ -73,11 +73,11 @@ trains a Linear Regression model, and predicts a student's exam score.
 
 Python 3, NumPy, Pandas, Matplotlib, Scikit-learn (library only), Streamlit, Git and GitHub.
 
-## Declaration of AI / online help
+## Declaration We used an Google and youtube
 
-(Write the truth here. Example:) We used an AI assistant (Claude) to explain Streamlit and to help
-draft the frontend and the README. Every member read and understands the code they submitted.
-List any other websites or tools used.
+
+We used an Google to help explain how we will do this project and it told us each step to perform it we participated in each and every step to understand the value of this project
+
 
 ## Work division
 
